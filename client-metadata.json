@@ -1,0 +1,22 @@
+{
+ "client_id": "https://vhailors.github.io/mcpcimd/client-metadata.json",
+ "client_name": "Tangem MCP Integration",
+ "redirect_uris": [
+  "https://mcp.tangem.org/callback",
+  "https://mcp.tangem.org",
+  "https://claude.ai/api/mcp/auth_callback"
+ ],
+ "grant_types": [
+  "client_credentials",
+  "authorization_code",
+  "urn:ietf:params:oauth:grant-type:token-exchange",
+  "urn:ietf:params:oauth:grant-type:device_code",
+  "refresh_token"
+ ],
+ "token_endpoint_auth_method": "private_key_jwt",
+ "token_endpoint_auth_signing_alg": "RS256",
+ "jwks_uri": "https://gist.githubusercontent.com/Vhailors/011ee87b415cd925920a4d6d50e228e7/raw/34e0bc024a529391dc579909315649a2df7283f5/jwks.json",
+ "response_types": [
+  "code"
+ ]
+}
